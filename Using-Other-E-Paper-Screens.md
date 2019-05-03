@@ -1,6 +1,6 @@
 Badgy **Rev 2A/2B** supports different E-Paper displays! You'll notice that there is a * jumper pad on the bottom right corner of the board; this jumper pad is required for different screens:
 
-**Pad Left Unconnected (default)**
+**Pad Unconnected (default)**
 * 1.54"
 * 2.13"
 * 2.9" (comes with Badgy)
