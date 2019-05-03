@@ -6,6 +6,9 @@ If you would like to replace the CH340C on your Badgy with the CP2104, we've des
 
 ## \*\*\*Please remove the E-Paper display first! The heat will damage the display!\*\*\*
 
+### Removing the E-Paper display
+You can remove the display by first disconnecting the ribbon cable from the connector, and slowly twisting/rotating the display to detach it from the sticky tape. Alternatively, use a sharp knife to remove the sticky tape by slicing it from under the display. ***Do not pull the display to remove it! The sticky tape is very strong and you will crack the display glass!***
+
 ### Removing the CH340C
 
 <img src="https://raw.githubusercontent.com/sqfmi/badgy/master/website/img/badgy_fix_1.JPG" width="309" height="550">
